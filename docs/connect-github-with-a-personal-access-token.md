@@ -25,7 +25,7 @@ You need a GitHub account with admin access to the repository you want to connec
 3. Enter the token in the **Personal access token** field and click **Save**.
 4. Select the repositories you want to include and click **Confirm selection**.
 
-Lorem Dynamics runs an initial data sync that takes up to 10 minutes for large repositories.
+Lorem Dynamics runs an initial data sync that takes up to 15 minutes for large repositories.
 
 ### Verify the connection
 
